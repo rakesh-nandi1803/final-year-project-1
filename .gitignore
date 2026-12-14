@@ -2,3 +2,4 @@ __pycache__/
 *.py[cod]
 desktop.ini
 Thumbs.db
+fraud_users.db
